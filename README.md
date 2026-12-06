@@ -109,7 +109,9 @@ pip install historecon
 
 ## GitHub Activity
 
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=panwarnalini-hub&theme=react-dark&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+[![Hourly development activity](assets/hourly-activity.svg)](https://github.com/panwarnalini-hub/panwarnalini-hub/actions/workflows/hourly-activity.yml)
+
+*Public default-branch commits by hour of day (IST), over the last seven completed days' worth of hours. Refreshes hourly when GitHub Actions runs; excludes private repositories, forks and automation-authored commits.*
 
 </div>
 
