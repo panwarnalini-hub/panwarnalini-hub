@@ -55,7 +55,7 @@ pip install delta-lake-utils
 
 [![PyPI version](https://badge.fury.io/py/historecon.svg)](https://pypi.org/project/historecon/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
-[![Downloads](https://static.pepy.tech/personalized-badge/historecon?period=total&units=international_system&left_color=black&right_color=yellowgreen&left_text=downloads)](https://pepy.tech/projects/historecon)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/historecon?label=downloads%2Fmonth&color=green)](https://pypistats.org/packages/historecon)
 
 **Explainable industrial time-series diagnostics and model observability**
 ```bash
