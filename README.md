@@ -88,7 +88,7 @@ pip install delta-lake-utils
 
 ## GitHub Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=panwarnalini-hub&theme=react-dark&hide_border=true&area=true)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=panwarnalini-hub&theme=react-dark&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 </div>
 
