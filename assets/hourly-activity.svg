@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img" aria-label="Hourly activity awaiting first refresh"><rect width="800" height="150" rx="14" fill="#10121c"/><g font-family="system-ui, sans-serif"><text x="28" y="42" font-size="19" font-weight="700" fill="#f1f0ff">Hourly development activity</text><text x="28" y="80" font-size="14" fill="#c4b5fd">Awaiting first successful public-data refresh</text><text x="28" y="113" font-size="12" fill="#a5a3c0">Rolling seven-day window · IST (UTC+05:30)</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="title desc">
+<title id="title">Public commit activity by hour in IST</title>
+<desc id="desc">308 commits across 15 scanned repositories; hourly counts: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 90, 52, 27, 64, 39, 29, 4]</desc>
+<rect width="800" height="320" rx="14" fill="#10121c"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="34" fill="#f1f0ff" font-size="19" font-weight="700">Hourly development activity</text>
+<text x="28" y="56" fill="#a5a3c0" font-size="12">30 Nov 2026 00:00 to 07 Dec 2026 00:00 IST</text>
+<text x="28" y="80" fill="#c4b5fd" font-size="13">308 commits · Peak hour: 17:00</text>
+<path d="M48 250.0H770" stroke="#303044" stroke-width="1"/>
+<text x="40" y="254.0" text-anchor="end" font-size="10" fill="#a5a3c0">0</text>
+<path d="M48 175.0H770" stroke="#303044" stroke-width="1"/>
+<text x="40" y="179.0" text-anchor="end" font-size="10" fill="#a5a3c0">45</text>
+<path d="M48 100.0H770" stroke="#303044" stroke-width="1"/>
+<text x="40" y="104.0" text-anchor="end" font-size="10" fill="#a5a3c0">90</text>
+<circle cx="63.0" cy="248" r="2" fill="#45445d"><title>00:00 IST: 0 commits</title></circle>
+<text x="63.0" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">00:00</text>
+<circle cx="93.1" cy="248" r="2" fill="#45445d"><title>01:00 IST: 0 commits</title></circle>
+<circle cx="123.2" cy="248" r="2" fill="#45445d"><title>02:00 IST: 0 commits</title></circle>
+<text x="123.2" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">02:00</text>
+<circle cx="153.3" cy="248" r="2" fill="#45445d"><title>03:00 IST: 0 commits</title></circle>
+<circle cx="183.4" cy="248" r="2" fill="#45445d"><title>04:00 IST: 0 commits</title></circle>
+<text x="183.4" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">04:00</text>
+<circle cx="213.5" cy="248" r="2" fill="#45445d"><title>05:00 IST: 0 commits</title></circle>
+<circle cx="243.5" cy="248" r="2" fill="#45445d"><title>06:00 IST: 0 commits</title></circle>
+<text x="243.5" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">06:00</text>
+<circle cx="273.6" cy="248" r="2" fill="#45445d"><title>07:00 IST: 0 commits</title></circle>
+<circle cx="303.7" cy="248" r="2" fill="#45445d"><title>08:00 IST: 0 commits</title></circle>
+<text x="303.7" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">08:00</text>
+<circle cx="333.8" cy="248" r="2" fill="#45445d"><title>09:00 IST: 0 commits</title></circle>
+<circle cx="363.9" cy="248" r="2" fill="#45445d"><title>10:00 IST: 0 commits</title></circle>
+<text x="363.9" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">10:00</text>
+<circle cx="394.0" cy="248" r="2" fill="#45445d"><title>11:00 IST: 0 commits</title></circle>
+<circle cx="424.0" cy="248" r="2" fill="#45445d"><title>12:00 IST: 0 commits</title></circle>
+<text x="424.0" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">12:00</text>
+<circle cx="454.1" cy="248" r="2" fill="#45445d"><title>13:00 IST: 0 commits</title></circle>
+<circle cx="484.2" cy="248" r="2" fill="#45445d"><title>14:00 IST: 0 commits</title></circle>
+<text x="484.2" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">14:00</text>
+<rect x="503.2" y="248.3" width="22.1" height="1.7" rx="3" fill="#6366f1"><title>15:00 IST: 1 commits</title></rect>
+<rect x="533.3" y="246.7" width="22.1" height="3.3" rx="3" fill="#6366f1"><title>16:00 IST: 2 commits</title></rect>
+<text x="544.4" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">16:00</text>
+<rect x="563.4" y="100.0" width="22.1" height="150.0" rx="3" fill="#a78bfa"><title>17:00 IST: 90 commits</title></rect>
+<rect x="593.5" y="163.3" width="22.1" height="86.7" rx="3" fill="#6366f1"><title>18:00 IST: 52 commits</title></rect>
+<text x="604.5" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">18:00</text>
+<rect x="623.6" y="205.0" width="22.1" height="45.0" rx="3" fill="#6366f1"><title>19:00 IST: 27 commits</title></rect>
+<rect x="653.7" y="143.3" width="22.1" height="106.7" rx="3" fill="#6366f1"><title>20:00 IST: 64 commits</title></rect>
+<text x="664.7" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">20:00</text>
+<rect x="683.8" y="185.0" width="22.1" height="65.0" rx="3" fill="#6366f1"><title>21:00 IST: 39 commits</title></rect>
+<rect x="713.8" y="201.7" width="22.1" height="48.3" rx="3" fill="#6366f1"><title>22:00 IST: 29 commits</title></rect>
+<text x="724.9" y="270" text-anchor="middle" font-size="10" fill="#b0aec8">22:00</text>
+<rect x="743.9" y="243.3" width="22.1" height="6.7" rx="3" fill="#6366f1"><title>23:00 IST: 4 commits</title></rect>
+<text x="28" y="300" fill="#a5a3c0" font-size="11">Public owned non-fork repositories · Default branches · Commit timestamps · IST (UTC+05:30)</text>
+</g></svg>
