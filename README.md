@@ -53,11 +53,13 @@ pip install delta-lake-utils
 
 ### historecon
 
-[![PyPI version](https://img.shields.io/pypi/v/historecon?label=PyPI&color=%236366F1)](https://pypi.org/project/historecon/)
+[![PyPI version](https://img.shields.io/pypi/v/historecon?label=PyPI&color=%236366F1&cacheSeconds=300&release=0.4.0)](https://pypi.org/project/historecon/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyPI Downloads](https://static.pepy.tech/personalized-badge/historecon?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/historecon)
 
 **Explainable industrial time-series diagnostics and model observability**
+
+Latest release: [v0.4.0](https://github.com/panwarnalini-hub/historecon/releases/tag/v0.4.0)
 ```bash
 pip install historecon
 ```
