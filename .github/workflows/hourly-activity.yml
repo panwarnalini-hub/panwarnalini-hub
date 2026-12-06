@@ -1,0 +1,52 @@
+name: Hourly GitHub activity
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/hourly_activity.py'
+      - 'scripts/test_hourly_activity.py'
+      - '.github/workflows/hourly-activity.yml'
+  pull_request:
+    paths:
+      - 'scripts/hourly_activity.py'
+      - 'scripts/test_hourly_activity.py'
+      - '.github/workflows/hourly-activity.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_hourly_activity.py'
+  refresh:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: hourly-activity-main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate activity using public GitHub metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/hourly_activity.py
+      - name: Commit chart if changed
+        run: |
+          git add assets/hourly-activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh hourly public activity'
+          git pull --rebase origin main
+          git push origin HEAD:main
