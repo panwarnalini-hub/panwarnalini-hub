@@ -18,7 +18,7 @@
 
 ### docling-extractor
 
-[![PyPI version](https://badge.fury.io/py/docling-extractor.svg)](https://pypi.org/project/docling-extractor/)
+[![PyPI version](https://img.shields.io/pypi/v/docling-extractor?label=PyPI&color=blue)](https://pypi.org/project/docling-extractor/)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Downloads](https://static.pepy.tech/personalized-badge/docling-extractor?period=total&units=international_system&left_color=black&right_color=yellowgreen&left_text=downloads)](https://pepy.tech/projects/docling-extractor)
 
@@ -34,7 +34,7 @@ pip install docling-extractor
 
 ### delta-lake-utils
 
-[![PyPI version](https://badge.fury.io/py/delta-lake-utils.svg)](https://pypi.org/project/delta-lake-utils/)
+[![PyPI version](https://img.shields.io/pypi/v/delta-lake-utils?label=PyPI&color=blue)](https://pypi.org/project/delta-lake-utils/)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyPI Downloads](https://static.pepy.tech/personalized-badge/delta-lake-utils?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/delta-lake-utils)
 
@@ -53,7 +53,7 @@ pip install delta-lake-utils
 
 ### historecon
 
-[![PyPI version](https://badge.fury.io/py/historecon.svg)](https://pypi.org/project/historecon/)
+[![PyPI version](https://img.shields.io/pypi/v/historecon?label=PyPI&color=blue)](https://pypi.org/project/historecon/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyPI Downloads](https://static.pepy.tech/personalized-badge/historecon?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/historecon)
 
