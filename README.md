@@ -47,6 +47,25 @@ pip install delta-lake-utils
 
 </td>
 </tr>
+
+<tr>
+<td colspan="2" align="center">
+
+### historecon
+
+[![PyPI version](https://badge.fury.io/py/historecon.svg)](https://pypi.org/project/historecon/)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
+[![Downloads](https://static.pepy.tech/personalized-badge/historecon?period=total&units=international_system&left_color=black&right_color=yellowgreen&left_text=downloads)](https://pepy.tech/projects/historecon)
+
+**Explainable industrial time-series diagnostics and model observability**
+```bash
+pip install historecon
+```
+
+[Documentation](https://pypi.org/project/historecon/) | [Source](https://github.com/panwarnalini-hub/historecon)
+
+</td>
+</tr>
 </table>
 
 </div>
@@ -100,6 +119,28 @@ pip install delta-lake-utils
 ## Featured Projects
 
 <table>
+
+<tr>
+<td colspan="2" valign="top">
+
+### Historecon — Industrial Time-Series Diagnostics
+[![Repo](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panwarnalini-hub/historecon)
+[![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/historecon/)
+
+Historian-neutral Python library for explainable signal diagnostics, historical baseline modelling and model-health monitoring.
+
+**Key Achievements:**
+- Published open-source Python package to PyPI
+- Evidence-backed signal diagnostics and operating-mode-aware statistical baselines
+- Walk-forward regression validation and model-health dashboards
+- Persistent alert lifecycle, Slack/Teams/webhook notifications and retry workers
+- Optional PostgreSQL-backed multi-worker delivery coordination
+- Docker deployment support and automated CI/CD with Trusted Publishing
+
+**Tech:** `Python` `Industrial IoT` `Time Series` `PostgreSQL` `Docker` `GitHub Actions`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
