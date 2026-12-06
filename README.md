@@ -127,7 +127,7 @@ pip install historecon
 <tr>
 <td colspan="2" valign="top">
 
-### Historecon — Industrial Time-Series Diagnostics
+### Historecon - Industrial Time-Series Diagnostics
 [![Repo](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panwarnalini-hub/historecon)
 [![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/historecon/)
 
