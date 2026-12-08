@@ -4,7 +4,7 @@
 <rect width="800" height="320" rx="14" fill="#10121c"/>
 <g font-family="system-ui, sans-serif">
 <text x="28" y="34" fill="#f1f0ff" font-size="19" font-weight="700">Hourly development activity</text>
-<text x="28" y="56" fill="#a5a3c0" font-size="12">01 Dec 2026 14:00 to 08 Dec 2026 14:00 IST</text>
+<text x="28" y="56" fill="#a5a3c0" font-size="12">02 Dec 2026 02:00 to 09 Dec 2026 02:00 IST</text>
 <text x="28" y="80" fill="#c4b5fd" font-size="13">357 commits · Peak hour: 17:00</text>
 <path d="M48 250.0H770" stroke="#303044" stroke-width="1"/>
 <text x="40" y="254.0" text-anchor="end" font-size="10" fill="#a5a3c0">0</text>
